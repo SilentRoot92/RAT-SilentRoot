@@ -8,19 +8,6 @@
   <img src="assets/banner.png" alt="RAT Banner" width="800">
 </div>
 
-## Tabla de Contenidos
-- [Características](#-características)
-- [Instalación](#-instalación)
-- [Uso](#-uso)
-- [Comandos](#-comandos)
-- [Estructura del Proyecto](#-estructura-del-proyecto)
-- [Generación de Payloads](#-generación-de-payloads)
-- [Compilación a EXE](#-compilación-a-exe)
-- [Capturas de Pantalla](#-capturas-de-pantalla)
-- [Seguridad](#-seguridad)
-- [Contribución](#-contribución)
-- [Licencia](#-licencia)
-
 ##  Características
 
 - **🔹 Interfaz CLI Interactiva** - Sistema de comandos estilo terminal
