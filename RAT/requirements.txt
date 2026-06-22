@@ -1,0 +1,5 @@
+pip install pyinstaller
+pip install colorama
+pip install cryptography
+pip install pypiwin32
+pip install pywin32
