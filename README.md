@@ -29,3 +29,7 @@
 ```bash
 git clone https://github.com/SilentRoot92/RAT-SilentRoot
 cd RAT
+
+### USO
+```bash
+python3 main.py
