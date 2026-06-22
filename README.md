@@ -25,11 +25,8 @@
 - Python 3.8 o superior
 - pip (gestor de paquetes de Python)
 
-### Clonar el Repositorio
+### Clonar el Repositorio y Uso
 ```bash
 git clone https://github.com/SilentRoot92/RAT-SilentRoot
 cd RAT
-
-### USO
-```bash
 python3 main.py
